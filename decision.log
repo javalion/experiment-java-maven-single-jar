@@ -1,0 +1,1 @@
+[2026-05-23T00:00:00Z] Created minimal pom.xml targeting Java 21. Used maven.compiler.release=21 as the single property needed to set source, target, and API compatibility in one setting.
